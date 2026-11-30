@@ -1,5 +1,17 @@
 # SAM manuscript — reuse-first development plan
 
+## Manuscript-first scope (30 November 2026)
+
+This project **upgrades Nadine's existing manuscript**, rather than replacing it with an unrelated method-development article. Use a simple two-part paper:
+
+1. **Main ecological analysis (78 exhaustive plots):** frozen, prompt-free SAM1 ViT-H applied across Baego, MOS, Yangambi and Yoko; validate visible-crown matching and errors in plot-level crown density, size distributions and canopy union cover, relating them to stand age, stem density and all-species basal area. These are the main Results and principal figures.
+2. **Focused Baego reference-quality case study:** retain Nadine's original multiple-expert annotations, QField field-linked crowns and disagreement/boundary uncertainty. Examine whether the QField sample is preferentially easy/large crowns, but do not assume intentional selection. Explain how reference choice changes reported SAM accuracy.
+
+Retain Nadine's study context, text and figures wherever supported. Prefer **four main figures**: study design, crown-level detection, ecological gradient, Baego expert/QField comparison. Previous scale analysis, crown merging/splitting diagnostics and alternative implementations are supplementary/diagnostic only where necessary. Avoid unnecessary SAM variants, hyperparameter searches, new training, or splitting the paper into multiple projects.
+
+Proceed by reusing existing code as documented below. Apply source-appropriate denominators: 78 plots for the main study; Nadine's expert/QField polygons only for the Baego sub-study. Clearly distinguish visual crown inventories from field inventories of stems.
+
+
 Repository: `kvanoost/Musanga`, branch `SAM`. This branch was forked from `V5`. **Do not edit historic `Crown/` notebooks in place.** New implementation belongs in `SAM/` and outputs in a dedicated, versioned Google Drive SAM folder. No existing results or raw files may be overwritten or deleted.
 
 ## Scientific target
